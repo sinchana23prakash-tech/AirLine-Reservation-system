@@ -1,0 +1,16 @@
+# Environment & OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+
+# IDE / Editor configuration
+.idea/
+.vscode/
+*.swp
+
+# Vendor / Composer (if applicable)
+/vendor/
